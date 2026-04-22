@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mr. Surname Blender</title>
+
+    
+
+    <script src="Question_2.JS"></script>
+</head>
+
+<body>
+
+<h1>Mr. Surname Blender</h1>
+
+<div>
+    <span>Surname:</span>
+    <input id="surname" type="text" size="20" />
+</div>
+
+<div>
+    <span>Font:</span>
+    <select id="font">
+        <option>Arial</option>
+        <option>Verdana</option>
+        <option>Comic Sans MS</option>
+        <option>Times New Roman</option>
+    </select>
+</div>
+
+<div>
+    <span>Position:</span>
+    <input id="sequential" name="pos" type="radio" value="seq" checked="checked" /> Sequential
+    <input id="random" name="pos" type="radio" value="rand" /> Random
+    <input id="reverse" name="pos" type="radio" value="rev" /> Reverse
+</div>
+
+<div>
+    <button id="blend-btn">Blend Now</button>
+</div>
+
+<div>
+    <span>Color:</span>
+    <select id="color">
+        <option value="black">Black</option>
+        <option value="red">Red</option>
+        <option value="blue">Blue</option>
+        <option value="green">Green</option>
+    </select>
+
+    <input id="font-size" type="number" placeholder="font size" value="16" />
+
+    <button id="apply-style">Apply Style</button>
+</div>
+
+
+<!-- Output Area -->
+<div id="output" style="position: relative; width: 300px; height: 150px; border: 1px solid black; margin-top: 10px;">
+</div>
+
+</body>
+</html>
